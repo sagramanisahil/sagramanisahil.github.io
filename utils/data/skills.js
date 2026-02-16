@@ -1,0 +1,16 @@
+export const skillsData = [
+  "Python",
+  "MySQL",
+  "PowerBI",
+  "Tableau",
+  "Excel",
+  "Pandas",
+  "NumPy",
+  "Matplotlib",
+  "Seaborn",
+  "Java",
+  "C++",
+  "Git",
+  "GitHub",
+  "Postgresql",
+];
